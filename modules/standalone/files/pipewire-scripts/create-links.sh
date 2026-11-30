@@ -16,5 +16,5 @@ pw-link alsa_input.usb-BEHRINGER_WING_010113U0604AAE214-00.multichannel-input:ca
 pw-link alsa_input.usb-BEHRINGER_WING_010113U0604AAE214-00.multichannel-input:capture_AUX3 'Chatot In - Stream Mix:input_2'
 # pw-link alsa_input.usb-BEHRINGER_WING_010113U0604AAE214-00.multichannel-input:capture_AUX6 'Chatot In - Stream Mix:input_1'
 # pw-link alsa_input.usb-BEHRINGER_WING_010113U0604AAE214-00.multichannel-input:capture_AUX7 'Chatot In - Stream Mix:input_2'
-pw-link alsa_input.usb-BEHRINGER_WING_010113U0604AAE214-00.multichannel-input:capture_AUX6 'Chatot In - Aux:input_1'
-pw-link alsa_input.usb-BEHRINGER_WING_010113U0604AAE214-00.multichannel-input:capture_AUX7 'Chatot In - Aux:input_2'
+pw-link alsa_input.usb-BEHRINGER_WING_010113U0604AAE214-00.multichannel-input:capture_AUX6 'Chatot In - Discord Mix:input_1'
+pw-link alsa_input.usb-BEHRINGER_WING_010113U0604AAE214-00.multichannel-input:capture_AUX7 'Chatot In - Discord Mix:input_2'
