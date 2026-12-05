@@ -19,6 +19,7 @@
 programs = [
   "firefox",
   "ghostty",
+  "luciole",
   "vscode",
 ]
 

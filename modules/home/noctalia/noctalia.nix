@@ -52,7 +52,7 @@ in {
           pinned = [
             "org.mozilla.Thunderbird"
             "firefox"
-            "org.kde.dolphin"
+            "dev.noctalia.luciole"
             "vesktop"
             "slack"
             "codium"
@@ -129,6 +129,13 @@ in {
           enabled = true;
           timeout = 900; # 15 minutes
           action = "screen_off";
+        };
+
+        theme.templates = {
+          enable_builtin_templates = true;
+          builtin_ids = [
+            "luciole"
+          ];
         };
       };
     };

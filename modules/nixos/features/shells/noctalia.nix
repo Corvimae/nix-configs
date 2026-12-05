@@ -10,7 +10,6 @@ in {
   config = lib.mkIf enable {
     environment.systemPackages = [
       pkgs.kitty
-      pkgs.kdePackages.dolphin
     ];
 
     programs.hyprland = {

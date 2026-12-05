@@ -12,6 +12,7 @@
     ./omniwm
     ./vscode
     ./git.nix
+    ./luciole.nix
     ./misc.nix
     ./obs.nix
     ./obsidian.nix

@@ -10,7 +10,7 @@ hl.bind("SUPER + tab", function ()
 
   if not workspace then
     return
-  endw
+  end
 
   for i = 1, #layouts do
     if layouts[i] == workspace.tiled_layout then

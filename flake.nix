@@ -55,6 +55,8 @@
       url = "github:HikariKnight/ScopeBuddy";
       inputs.nixpkgs.follows = "nixpkgs";
     };
+
+    luciole.url = "github:noctalia-dev/luciole";
   };
 
   outputs = {
