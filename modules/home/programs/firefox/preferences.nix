@@ -3,6 +3,10 @@
 
   "browser.startup.page" = 3; # restore previous session on startup
 
+  # actual personal settings
+  "browser.tabs.insertAfterCurrent" = true;
+  "browser.tabs.insertRelatedAfterCurrent" = true;
+
   # hm-specific stuff
   "extensions.autoDisableScopes" = 0; # auto-enable extensions
 
